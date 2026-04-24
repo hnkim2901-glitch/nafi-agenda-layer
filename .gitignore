@@ -1,0 +1,42 @@
+﻿# ===== 환경 변수·API 키 =====
+.env
+.env.local
+.env.*.local
+
+# ===== 민감 데이터 =====
+data/input/*
+data/output/*
+data/reference/internal/*
+!data/input/.gitkeep
+!data/input/SCHEMA.md
+!data/output/.gitkeep
+!data/reference/internal/.gitkeep
+!data/reference/internal/SCHEMA.md
+
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+env/
+*.egg-info/
+
+# ===== SQLite =====
+*.db
+*.sqlite
+*.sqlite3
+
+# ===== 에디터 =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Claude Code =====
+.claude/local/
+
+# ===== 로그 =====
+logs/
+*.log
